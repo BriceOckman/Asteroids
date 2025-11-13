@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # Runtime generated files
-gamestate.jsonl
+game_state.jsonl
